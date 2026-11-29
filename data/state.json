@@ -1,11 +1,9 @@
 {
-  "today": {
-    "date": "2026-11-29",
-    "a": "tr",
-    "b": "cn",
-    "pollId": "XLMDSrgareg"
+  "today": null,
+  "next": {
+    "a": "us",
+    "b": "gb"
   },
-  "next": null,
   "history": [
     {
       "date": "2026-10-19",
@@ -659,6 +657,23 @@
       "next": {
         "a": "tr",
         "b": "cn"
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "a": "tr",
+      "b": "cn",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "cn",
+      "score": "2-3",
+      "pollId": "XLMDSrgareg",
+      "longId": "NfCjSOEy63w",
+      "highlightId": "Sitx71nfrqY",
+      "montageId": "VseK_AbH4wY",
+      "next": {
+        "a": "us",
+        "b": "gb"
       }
     }
   ]
