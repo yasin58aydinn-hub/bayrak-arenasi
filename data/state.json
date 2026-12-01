@@ -1,11 +1,9 @@
 {
-  "today": {
-    "date": "2026-11-30",
-    "a": "us",
-    "b": "gb",
-    "pollId": "lH3IRbTnnEo"
+  "today": null,
+  "next": {
+    "a": "ua",
+    "b": "tr"
   },
-  "next": null,
   "history": [
     {
       "date": "2026-10-19",
@@ -676,6 +674,23 @@
       "next": {
         "a": "us",
         "b": "gb"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "a": "us",
+      "b": "gb",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "us",
+      "score": "3-2",
+      "pollId": "lH3IRbTnnEo",
+      "longId": "zr7MvU80Tqs",
+      "highlightId": "_worEhzA1z4",
+      "montageId": "43WBvZuglfI",
+      "next": {
+        "a": "ua",
+        "b": "tr"
       }
     }
   ]
