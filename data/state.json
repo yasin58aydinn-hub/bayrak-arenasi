@@ -1,11 +1,9 @@
 {
-  "today": {
-    "date": "2026-12-07",
-    "a": "az",
-    "b": "eg",
-    "pollId": "3vDCFVE-Zzs"
+  "today": null,
+  "next": {
+    "a": "es",
+    "b": "tr"
   },
-  "next": null,
   "history": [
     {
       "date": "2026-10-19",
@@ -778,6 +776,23 @@
       "next": {
         "a": "az",
         "b": "eg"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "a": "az",
+      "b": "eg",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "az",
+      "score": "3-2",
+      "pollId": "3vDCFVE-Zzs",
+      "longId": "sOaYCNo0CJA",
+      "highlightId": "w5M0i_adBoA",
+      "montageId": "9AyknU3IZGQ",
+      "next": {
+        "a": "es",
+        "b": "tr"
       }
     }
   ]
