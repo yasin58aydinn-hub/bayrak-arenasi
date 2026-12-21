@@ -1,11 +1,9 @@
 {
-  "today": {
-    "date": "2026-12-21",
-    "a": "it",
-    "b": "eg",
-    "pollId": "cJNe_EftGD8"
+  "today": null,
+  "next": {
+    "a": "us",
+    "b": "tr"
   },
-  "next": null,
   "history": [
     {
       "date": "2026-10-19",
@@ -1016,6 +1014,23 @@
       "next": {
         "a": "it",
         "b": "eg"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "a": "it",
+      "b": "eg",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "eg",
+      "score": "2-3",
+      "pollId": "cJNe_EftGD8",
+      "longId": "EG_t9axMuqA",
+      "highlightId": "LlQer3HBloY",
+      "montageId": "JVv3OXgbZsA",
+      "next": {
+        "a": "us",
+        "b": "tr"
       }
     }
   ]
