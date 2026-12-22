@@ -1,51 +1,6 @@
 {
-  "updated": "2026-12-20T23:48:12.806Z",
+  "updated": "2026-12-22T02:21:36.502Z",
   "days": [
-    {
-      "date": "2026-10-19",
-      "a": "tr",
-      "b": "ru",
-      "votesA": 1,
-      "votesB": 0,
-      "winner": "tr",
-      "score": "3-2",
-      "oylama": {
-        "id": "EO16YOjauio",
-        "views": 2442,
-        "likes": 17,
-        "comments": 9,
-        "title": "Türkiye mi Rusya mı? Yorumunla güç ver ⚔️ #türkiye #rusya",
-        "publishedAt": "2026-10-19T07:33:11Z",
-        "watchMinutes": 227,
-        "avgViewSec": 12,
-        "avgViewPct": 111.45,
-        "subsGained": 3
-      },
-      "maç": {
-        "id": "XLN1XShbiFQ",
-        "views": 10,
-        "likes": 1,
-        "comments": 0,
-        "title": "TÜRKİYE vs RUSYA | 1 Yorum vs 0 Yorum: Kim Kazandı? ⚔️",
-        "publishedAt": "2026-10-19T17:00:04Z",
-        "watchMinutes": 12,
-        "avgViewSec": 93,
-        "avgViewPct": 41.93,
-        "subsGained": 0
-      },
-      "özet": {
-        "id": "Tpt-H9pJouM",
-        "views": 1426,
-        "likes": 12,
-        "comments": 0,
-        "title": "Türkiye vs Rusya: K.O. anı! ⚔️ #türkiye #rusya",
-        "publishedAt": "2026-10-19T17:10:08Z",
-        "watchMinutes": 152,
-        "avgViewSec": 13,
-        "avgViewPct": 75.71,
-        "subsGained": 3
-      }
-    },
     {
       "date": "2026-10-20",
       "a": "tr",
@@ -131,8 +86,8 @@
         "title": "UKRAYNA vs İNGİLTERE | Kılıç Düellosu: Kim Kazandı? ⚔️",
         "publishedAt": "2026-10-21T17:00:36Z",
         "watchMinutes": 3,
-        "avgViewSec": 59,
-        "avgViewPct": 25.019999999999996,
+        "avgViewSec": 45,
+        "avgViewPct": 19.06,
         "subsGained": 0
       },
       "özet": {
@@ -266,7 +221,7 @@
         "publishedAt": "2026-10-24T11:00:25Z",
         "watchMinutes": 124,
         "avgViewSec": 12,
-        "avgViewPct": 77.48,
+        "avgViewPct": 77.18,
         "subsGained": 1
       }
     },
@@ -280,7 +235,7 @@
       "score": "3-2",
       "oylama": {
         "id": "2OUrQ1PVhfM",
-        "views": 1194,
+        "views": 1195,
         "likes": 10,
         "comments": 8,
         "title": "Azerbaycan mı Ukrayna mı? Yorumunla güç ver ⚔️ #azerbaycan #ukrayna",
@@ -304,7 +259,7 @@
       },
       "özet": {
         "id": "5idkMVYF7cI",
-        "views": 1217,
+        "views": 1219,
         "likes": 7,
         "comments": 5,
         "title": "Azerbaycan vs Ukrayna: K.O. anı! ⚔️ #azerbaycan #ukrayna",
@@ -316,7 +271,7 @@
       },
       "montaj": {
         "id": "YBbRMOAfshQ",
-        "views": 1255,
+        "views": 1257,
         "likes": 4,
         "comments": 1,
         "title": "Azerbaycan vs Ukrayna: En sert anlar! ⚔️ #azerbaycan #ukrayna",
@@ -458,7 +413,7 @@
         "publishedAt": "2026-10-27T05:57:15Z",
         "watchMinutes": 80,
         "avgViewSec": 10,
-        "avgViewPct": 67.13,
+        "avgViewPct": 67.08,
         "subsGained": 1
       },
       "maç": {
@@ -544,14 +499,14 @@
       },
       "montaj": {
         "id": "MGkLEOJotx4",
-        "views": 2918,
+        "views": 2922,
         "likes": 14,
         "comments": 0,
         "title": "Azerbaycan vs Türkiye: En sert anlar! ⚔️ #azerbaycan #türkiye",
         "publishedAt": "2026-10-29T11:00:13Z",
         "watchMinutes": 402,
         "avgViewSec": 13,
-        "avgViewPct": 87.02,
+        "avgViewPct": 86.99,
         "subsGained": 4
       }
     },
@@ -646,7 +601,7 @@
       },
       "özet": {
         "id": "h51th0AOzGo",
-        "views": 1015,
+        "views": 1017,
         "likes": 4,
         "comments": 1,
         "title": "İtalya vs Türkiye: K.O. anı! ⚔️ #italya #türkiye",
@@ -703,7 +658,7 @@
       },
       "özet": {
         "id": "CYUvKOvdLfs",
-        "views": 449,
+        "views": 451,
         "likes": 5,
         "comments": 1,
         "title": "İtalya vs Brezilya: K.O. anı! ⚔️ #italya #brezilya",
@@ -881,7 +836,7 @@
         "publishedAt": "2026-11-03T17:10:28Z",
         "watchMinutes": 104,
         "avgViewSec": 11,
-        "avgViewPct": 55.28999999999999,
+        "avgViewPct": 55.34,
         "subsGained": 1
       },
       "montaj": {
@@ -914,7 +869,7 @@
         "publishedAt": "2026-11-04T06:22:39Z",
         "watchMinutes": 0,
         "avgViewSec": 6,
-        "avgViewPct": 39.27,
+        "avgViewPct": 43.2,
         "subsGained": 0
       },
       "maç": {
@@ -943,7 +898,7 @@
       },
       "montaj": {
         "id": "RMOFlQ56sQI",
-        "views": 753,
+        "views": 754,
         "likes": 7,
         "comments": 0,
         "title": "Rusya vs Fransa: En sert anlar! ⚔️ #rusya #fransa",
@@ -971,7 +926,7 @@
         "publishedAt": "2026-11-05T06:25:54Z",
         "watchMinutes": 189,
         "avgViewSec": 11,
-        "avgViewPct": 71.99,
+        "avgViewPct": 71.93,
         "subsGained": 2
       },
       "maç": {
@@ -988,7 +943,7 @@
       },
       "özet": {
         "id": "ggT2UCX_-sM",
-        "views": 1459,
+        "views": 1460,
         "likes": 8,
         "comments": 4,
         "title": "Güney Kore vs Türkiye: K.O. anı! ⚔️ #güneykore #türkiye",
@@ -1052,7 +1007,7 @@
         "publishedAt": "2026-11-06T17:10:22Z",
         "watchMinutes": 66,
         "avgViewSec": 10,
-        "avgViewPct": 63.580000000000005,
+        "avgViewPct": 63.61,
         "subsGained": 2
       },
       "montaj": {
@@ -1064,7 +1019,7 @@
         "publishedAt": "2026-11-07T11:00:22Z",
         "watchMinutes": 27,
         "avgViewSec": 11,
-        "avgViewPct": 72.36,
+        "avgViewPct": 72.33,
         "subsGained": 0
       }
     },
@@ -1078,7 +1033,7 @@
       "score": "2-3",
       "oylama": {
         "id": "M0wIpaXek9E",
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 1,
         "title": "Türkiye mi Brezilya mı? Yorumunla güç ver ⚔️ #türkiye #brezilya",
@@ -1216,7 +1171,7 @@
       },
       "özet": {
         "id": "hWw9SOobwlc",
-        "views": 1312,
+        "views": 1318,
         "likes": 3,
         "comments": 1,
         "title": "ABD vs Türkiye: K.O. anı! ⚔️ #abd #türkiye",
@@ -1387,14 +1342,14 @@
       },
       "özet": {
         "id": "QEPHv-mgyNY",
-        "views": 2429,
+        "views": 2430,
         "likes": 11,
         "comments": 3,
         "title": "Azerbaycan vs Japonya: K.O. anı! ⚔️ #azerbaycan #japonya",
         "publishedAt": "2026-11-13T17:10:04Z",
-        "watchMinutes": 377,
+        "watchMinutes": 378,
         "avgViewSec": 15,
-        "avgViewPct": 75.91,
+        "avgViewPct": 75.85,
         "subsGained": 6
       },
       "montaj": {
@@ -1902,8 +1857,8 @@
         "title": "Türkiye vs İsveç: K.O. anı! ⚔️ #türkiye #isveç",
         "publishedAt": "2026-11-23T17:10:36Z",
         "watchMinutes": 1,
-        "avgViewSec": 10,
-        "avgViewPct": 62.419999999999995,
+        "avgViewSec": 9,
+        "avgViewPct": 57.11999999999999,
         "subsGained": 0
       },
       "montaj": {
@@ -2059,7 +2014,7 @@
       },
       "özet": {
         "id": "RevTigiRQJQ",
-        "views": 9,
+        "views": 10,
         "likes": 0,
         "comments": 0,
         "title": "Güney Kore vs İngiltere: K.O. anı! ⚔️ #güneykore #ingiltere",
@@ -2169,7 +2124,7 @@
       },
       "özet": {
         "id": "b6p9Ar2yhxg",
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0,
         "title": "Hindistan vs Almanya: K.O. anı! ⚔️ #hindistan #almanya",
@@ -2511,7 +2466,7 @@
       },
       "montaj": {
         "id": "7w7Rln7TKVc",
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "title": "Rusya vs Hindistan: En sert anlar! ⚔️ #rusya #hindistan",
@@ -2617,7 +2572,7 @@
       },
       "montaj": {
         "id": "9AyknU3IZGQ",
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "title": "Azerbaycan vs Mısır: En sert anlar! ⚔️ #azerbaycan #mısır",
@@ -2721,8 +2676,8 @@
         "title": "Polonya vs Meksika: K.O. anı! ⚔️ #polonya #meksika",
         "publishedAt": "2026-12-10T17:10:21Z",
         "watchMinutes": 0,
-        "avgViewSec": 13,
-        "avgViewPct": 63.1,
+        "avgViewSec": 15,
+        "avgViewPct": 74.59,
         "subsGained": 0
       },
       "montaj": {
@@ -2772,7 +2727,7 @@
       },
       "özet": {
         "id": "MG8XGN9PUpU",
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 1,
         "title": "İtalya vs Türkiye: K.O. anı! ⚔️ #italya #türkiye",
@@ -2888,13 +2843,13 @@
         "title": "Güney Kore vs Türkiye: K.O. anı! ⚔️ #güneykore #türkiye",
         "publishedAt": "2026-12-13T17:10:07Z",
         "watchMinutes": 1,
-        "avgViewSec": 16,
-        "avgViewPct": 98.12,
+        "avgViewSec": 15,
+        "avgViewPct": 89.61,
         "subsGained": 0
       },
       "montaj": {
         "id": "6o8T0s1dKz8",
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "title": "Güney Kore vs Türkiye: En sert anlar! ⚔️ #güneykore #türkiye",
@@ -3008,7 +2963,7 @@
       },
       "montaj": {
         "id": "onZcRMGyVxo",
-        "views": 9,
+        "views": 11,
         "likes": 0,
         "comments": 0,
         "title": "Brezilya vs Türkiye: En sert anlar! ⚔️ #brezilya #türkiye",
@@ -3116,8 +3071,8 @@
         "title": "Türkiye vs Mısır: K.O. anı! ⚔️ #türkiye #mısır",
         "publishedAt": "2026-12-17T17:10:31Z",
         "watchMinutes": 1,
-        "avgViewSec": 10,
-        "avgViewPct": 51.04,
+        "avgViewSec": 9,
+        "avgViewPct": 46.18,
         "subsGained": 0
       },
       "montaj": {
@@ -3181,8 +3136,8 @@
         "title": "İspanya vs Azerbaycan: En sert anlar! ⚔️ #ispanya #azerbaycan",
         "publishedAt": "2026-12-18T11:00:35Z",
         "watchMinutes": 0,
-        "avgViewSec": 0,
-        "avgViewPct": 4.12,
+        "avgViewSec": 6,
+        "avgViewPct": 42.91,
         "subsGained": 0
       }
     },
@@ -3202,8 +3157,8 @@
         "title": "Almanya mı Türkiye mi? Yorumunla güç ver ⚔️ #almanya #türkiye",
         "publishedAt": "2026-12-18T11:30:32Z",
         "watchMinutes": 0,
-        "avgViewSec": 0,
-        "avgViewPct": 0,
+        "avgViewSec": 12,
+        "avgViewPct": 79,
         "subsGained": 0
       },
       "maç": {
@@ -3212,7 +3167,11 @@
         "likes": 0,
         "comments": 0,
         "title": "ALMANYA vs TÜRKİYE | Kılıç Düellosu: Kim Kazandı? ⚔️",
-        "publishedAt": "2026-12-18T19:51:30Z"
+        "publishedAt": "2026-12-18T19:51:30Z",
+        "watchMinutes": 0,
+        "avgViewSec": 0,
+        "avgViewPct": 0,
+        "subsGained": 0
       },
       "özet": {
         "id": "dIyOGU5euXA",
@@ -3220,7 +3179,11 @@
         "likes": 0,
         "comments": 1,
         "title": "Almanya vs Türkiye: K.O. anı! ⚔️ #almanya #türkiye",
-        "publishedAt": "2026-12-18T19:51:03Z"
+        "publishedAt": "2026-12-18T19:51:03Z",
+        "watchMinutes": 0,
+        "avgViewSec": 8,
+        "avgViewPct": 47.06,
+        "subsGained": 0
       },
       "montaj": {
         "id": "BZSuPwFc17s",
@@ -3228,7 +3191,11 @@
         "likes": 0,
         "comments": 0,
         "title": "Almanya vs Türkiye: En sert anlar! ⚔️ #almanya #türkiye",
-        "publishedAt": "2026-12-19T11:00:15Z"
+        "publishedAt": "2026-12-19T11:00:15Z",
+        "watchMinutes": 0,
+        "avgViewSec": 6,
+        "avgViewPct": 39.21,
+        "subsGained": 0
       }
     },
     {
@@ -3245,7 +3212,11 @@
         "likes": 0,
         "comments": 1,
         "title": "Güney Kore mi ABD mi? Yorumunla güç ver ⚔️ #güneykore #abd",
-        "publishedAt": "2026-12-19T10:55:09Z"
+        "publishedAt": "2026-12-19T10:55:09Z",
+        "watchMinutes": 0,
+        "avgViewSec": 0,
+        "avgViewPct": 0,
+        "subsGained": 0
       },
       "maç": {
         "id": "bbCwkA5rqsI",
@@ -3253,15 +3224,23 @@
         "likes": 0,
         "comments": 0,
         "title": "GÜNEY KORE vs ABD | Kılıç Düellosu: Kim Kazandı? ⚔️",
-        "publishedAt": "2026-12-19T19:12:26Z"
+        "publishedAt": "2026-12-19T19:12:26Z",
+        "watchMinutes": 0,
+        "avgViewSec": 12,
+        "avgViewPct": 6.04,
+        "subsGained": 0
       },
       "özet": {
         "id": "yZGka6PYttM",
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "comments": 1,
         "title": "Güney Kore vs ABD: K.O. anı! ⚔️ #güneykore #abd",
-        "publishedAt": "2026-12-19T19:12:24Z"
+        "publishedAt": "2026-12-19T19:12:24Z",
+        "watchMinutes": 0,
+        "avgViewSec": 21,
+        "avgViewPct": 102.32999999999998,
+        "subsGained": 0
       },
       "montaj": {
         "id": "8wDSeu8lqL8",
@@ -3290,7 +3269,7 @@
       },
       "maç": {
         "id": "kAXYXvcVbFE",
-        "views": 0,
+        "views": 1,
         "likes": 0,
         "comments": 0,
         "title": "TÜRKİYE vs FRANSA | Kılıç Düellosu: Kim Kazandı? ⚔️",
@@ -3298,19 +3277,60 @@
       },
       "özet": {
         "id": "5qznGWU_JKY",
-        "views": 4,
+        "views": 14,
         "likes": 0,
-        "comments": 0,
+        "comments": 1,
         "title": "Türkiye vs Fransa: K.O. anı! ⚔️ #türkiye #fransa",
         "publishedAt": "2026-12-20T19:23:40Z"
       },
       "montaj": {
         "id": "F_aD-fEE50M",
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
         "title": "Türkiye vs Fransa: En sert anlar! ⚔️ #türkiye #fransa",
-        "publishedAt": "2026-12-20T19:23:16Z"
+        "publishedAt": "2026-12-21T11:00:13Z"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "a": "it",
+      "b": "eg",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "eg",
+      "score": "2-3",
+      "oylama": {
+        "id": "cJNe_EftGD8",
+        "views": 0,
+        "likes": 0,
+        "comments": 1,
+        "title": "İtalya mı Mısır mı? Yorumunla güç ver ⚔️ #italya #mısır",
+        "publishedAt": "2026-12-21T13:29:34Z"
+      },
+      "maç": {
+        "id": "EG_t9axMuqA",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "title": "İTALYA vs MISIR | Kılıç Düellosu: Kim Kazandı? ⚔️",
+        "publishedAt": "2026-12-21T22:41:50Z"
+      },
+      "özet": {
+        "id": "LlQer3HBloY",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "title": "İtalya vs Mısır: K.O. anı! ⚔️ #italya #mısır",
+        "publishedAt": "2026-12-21T22:41:56Z"
+      },
+      "montaj": {
+        "id": "JVv3OXgbZsA",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "title": "İtalya vs Mısır: En sert anlar! ⚔️ #italya #mısır",
+        "publishedAt": "2026-12-21T22:41:58Z"
       }
     }
   ]
