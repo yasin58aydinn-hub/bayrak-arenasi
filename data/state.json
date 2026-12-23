@@ -1,11 +1,9 @@
 {
-  "today": {
-    "date": "2026-12-23",
-    "a": "jp",
-    "b": "az",
-    "pollId": "jkc1mnWS-7k"
+  "today": null,
+  "next": {
+    "a": "tr",
+    "b": "az"
   },
-  "next": null,
   "history": [
     {
       "date": "2026-10-19",
@@ -1049,6 +1047,23 @@
       "montageId": "kc_kPI2SmIA",
       "next": {
         "a": "jp",
+        "b": "az"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "a": "jp",
+      "b": "az",
+      "votesA": 0,
+      "votesB": 0,
+      "winner": "jp",
+      "score": "3-2",
+      "pollId": "jkc1mnWS-7k",
+      "longId": "2jsVf_ALj20",
+      "highlightId": "MQauX5D8MAg",
+      "montageId": "JqROCMhJ20Y",
+      "next": {
+        "a": "tr",
         "b": "az"
       }
     }
