@@ -1,9 +1,11 @@
 {
-  "today": null,
-  "next": {
+  "today": {
+    "date": "2026-12-25",
     "a": "in",
-    "b": "eg"
+    "b": "eg",
+    "pollId": "9UMhwbfF90Q"
   },
+  "next": null,
   "history": [
     {
       "date": "2026-10-19",
