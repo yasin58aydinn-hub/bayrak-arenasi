@@ -1,27 +1,28 @@
 # Bayrak Arenası performans raporu
-Son güncelleme: 2026-12-28 00:11 UTC
+Son güncelleme: 2026-12-29 03:11 UTC
 
 ## Son 7 gün
-- Oylama Shorts'ları: 11 izlenme, ortalama 0 oy
+- Oylama Shorts'ları: 13 izlenme, ortalama 0 oy
 - Maç videoları: 9 izlenme, ortalama izlenme oranı %3
-- Özet Shorts'ları: 27 izlenme
-- Montaj Shorts'ları: 65 izlenme
+- Özet Shorts'ları: 39 izlenme
+- Montaj Shorts'ları: 69 izlenme
 - Kazanılan abone (videolardan): 0
 
 
 ## Günlük
 | Tarih | Maç | Oy | Skor | Oylama izl. | Maç izl. | Maç ort. izlenme | Özet izl. | Montaj izl. | Yorum (oylama) |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 | İngiltere - Yunanistan | 0-0 | 3-2 | 0 | 0 | - | 0 | 0 | 1 |
-| 2026-12-26 | Hollanda - Türkiye | 0-0 | 3-2 | 2 | 0 | - | 5 | 12 | 1 |
+| 2026-12-29 | Pakistan - Türkiye | 0-0 | 2-3 | 0 | 0 | - | 0 | 0 | 1 |
+| 2026-12-27 | İngiltere - Yunanistan | 0-0 | 3-2 | 0 | 0 | - | 5 | 3 | 1 |
+| 2026-12-26 | Hollanda - Türkiye | 0-0 | 3-2 | 2 | 0 | - | 6 | 20 | 1 |
 | 2026-12-25 | Hindistan - Mısır | 0-0 | 2-3 | 0 | 0 | - | 0 | 3 | 1 |
-| 2026-12-24 | Türkiye - Azerbaycan | 0-0 | 3-2 | 6 | 9 | %3 | 4 | 10 | 1 |
-| 2026-12-23 | Japonya - Azerbaycan | 0-0 | 3-2 | 3 | 0 | - | 17 | 27 | 1 |
+| 2026-12-24 | Türkiye - Azerbaycan | 0-0 | 3-2 | 7 | 9 | %3 | 9 | 10 | 1 |
+| 2026-12-23 | Japonya - Azerbaycan | 0-0 | 3-2 | 4 | 0 | - | 18 | 27 | 1 |
 | 2026-12-22 | ABD - Türkiye | 0-0 | 2-3 | 0 | 0 | - | 1 | 6 | 1 |
 | 2026-12-22 | İtalya - Mısır | 0-0 | 2-3 | 0 | 0 | - | 0 | 7 | 1 |
 | 2026-12-20 | Türkiye - Fransa | 0-0 | 2-3 | 3 | 3 | %2 | 15 | 8 | 1 |
-| 2026-12-19 | Güney Kore - ABD | 0-0 | 2-3 | 2 | 1 | %6 | 18 | 3 | 1 |
-| 2026-12-18 | Almanya - Türkiye | 0-0 | 3-2 | 7 | 1 | %0 | 2 | 16 | 2 |
+| 2026-12-19 | Güney Kore - ABD | 0-0 | 2-3 | 2 | 1 | %6 | 19 | 4 | 1 |
+| 2026-12-18 | Almanya - Türkiye | 0-0 | 3-2 | 7 | 1 | %0 | 3 | 17 | 2 |
 | 2026-12-17 | İspanya - Azerbaycan | 0-0 | 3-2 | 0 | 0 | - | 20 | 31 | 1 |
 | 2026-12-17 | Türkiye - Mısır | 0-0 | 3-2 | 0 | 3 | %0 | 16 | 1 | 1 |
 | 2026-12-16 | İngiltere - Ukrayna | 0-0 | 2-3 | 1 | 2 | %0 | 2 | 2 | 1 |
@@ -54,8 +55,8 @@ Son güncelleme: 2026-12-28 00:11 UTC
 | 2026-11-16 | Türkiye - İngiltere | 0-0 | 2-3 | 3 | 1 | %14 | 22 | 19 | 1 |
 | 2026-11-15 | Polonya - Ukrayna | 0-0 | 2-3 | 3 | 1 | %4 | 10 | 13 | 1 |
 | 2026-11-14 | Türkiye - Hollanda | 1-0 | 3-2 | 24 | 8 | %16 | 9 | 46 | 2 |
-| 2026-11-13 | Azerbaycan - Japonya | 0-0 | 2-3 | 51 | 27 | %30 | 2.458 | 1.480 | 1 |
-| 2026-11-12 | Türkiye - Polonya | 0-0 | 3-2 | 24 | 74 | %10 | 1.790 | 3.125 | 1 |
+| 2026-11-13 | Azerbaycan - Japonya | 0-0 | 2-3 | 51 | 27 | %30 | 2.461 | 1.480 | 1 |
+| 2026-11-12 | Türkiye - Polonya | 0-0 | 3-2 | 24 | 74 | %10 | 1.790 | 3.128 | 1 |
 | 2026-11-10 | Güney Kore - İtalya | 0-0 | 2-3 | 18 | 63 | %19 | 29 | 48 | 1 |
 | 2026-11-09 | ABD - Türkiye | 0-0 | 2-3 | 9 | 11 | %33 | 1.324 | 40 | 1 |
 | 2026-11-08 | Pakistan - Japonya | 0-0 | 2-3 | 12 | 2 | %51 | 12 | 16 | 1 |
@@ -63,15 +64,14 @@ Son güncelleme: 2026-12-28 00:11 UTC
 | 2026-11-06 | ABD - Yunanistan | 0-0 | 3-2 | 9 | 5 | %28 | 919 | 432 | 1 |
 | 2026-11-05 | Güney Kore - Türkiye | 0-0 | 3-2 | 1.801 | 43 | %14 | 1.462 | 1.011 | 7 |
 | 2026-11-04 | Rusya - Fransa | 0-0 | 3-2 | 10 | 12 | %12 | 15 | 756 | 1 |
-| 2026-11-03 | Mısır - Türkiye | 0-0 | 2-3 | 14 | 28 | %18 | 1.007 | 1.026 | 1 |
+| 2026-11-03 | Mısır - Türkiye | 0-0 | 2-3 | 14 | 28 | %18 | 1.007 | 1.027 | 1 |
 | 2026-11-02 | Arjantin - İspanya | 0-0 | 3-2 | 9 | 2 | %7 | 308 | 991 | 1 |
 | 2026-11-01 | Türkiye - Fransa | 0-0 | 2-3 | 5 | 1 | %100 | 653 | 1.032 | 1 |
 | 2026-10-31 | İtalya - Brezilya | 0-0 | 2-3 | 1.149 | 3 | %19 | 451 | 746 | 2 |
 | 2026-10-30 | İtalya - Türkiye | 0-0 | 3-2 | 16 | 6 | %14 | 1.018 | 911 | 1 |
 | 2026-10-29 | ABD - Polonya | 0-0 | 3-2 | 5 | 11 | %22 | 540 | 1.024 | 1 |
-| 2026-10-28 | Azerbaycan - Türkiye | 0-0 | 3-2 | 1.637 | 31 | %33 | 1.111 | 2.932 | 5 |
+| 2026-10-28 | Azerbaycan - Türkiye | 0-0 | 3-2 | 1.637 | 31 | %33 | 1.111 | 2.933 | 5 |
 | 2026-10-27 | Hollanda - Almanya | 0-0 | 2-3 | 971 | 3 | %38 | 1.021 | 961 | 1 |
-| 2026-10-26 | Türkiye - Meksika | 0-0 | 3-2 | 1.073 | 6 | %65 | 1.117 | 1.018 | 3 |
 
 ## En çok izlenen maçlar
 1. Türkiye - Polonya (2026-11-12): 74 izlenme
